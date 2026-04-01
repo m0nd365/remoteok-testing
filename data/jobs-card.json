@@ -1,0 +1,207 @@
+[
+    {
+        "img": "images/safety-wing.png",
+        "logo": "images/safety-wing.png",
+        "title": "Nomad Insurance by SafetyWing",
+        "company": "SafetyWing",
+        "desc": "Global health coverage for remote workers and nomads",
+        "cardType": "ad",
+        "verified": false,
+        "isAd": true
+    },
+    {
+        "logo": "images/resizeapi1.webp",
+        "title": "Junior Crypto Analyst & Trader",
+        "company": "ELEMENTAL TERRA",
+        "website": "elementalterra.com",
+        "location": "🌍 Worldwide",
+        "salary": "💰 $50k - $70k",
+        "salary_range": "$50,000 — $70,000/year",
+        "type": "⏰ Part time",
+        "posted": "20d",
+        "cardType": "job",
+        "verified": true,
+        "isAd": false,
+        "keyword": "PRETTILY",
+        "keyword_code": "123456",
+        "apply_url": "https://elementalterra.com/work/remoteok",
+        "share_link": "rok.co/vu",
+        "intro_p1": "Elemental Terra is a young and rapidly developing company working in the field of digital markets and analytics. We bring together enterprising people who want to master modern approaches to trading, analysis and decision-making in a dynamic market environment.",
+        "intro_p2": "We are currently looking for a Junior Crypto Analyst & Trader, a novice specialist who is ready to complete training, perform real trading operations and develop under the guidance of experienced mentors.",
+        
+        "tap": [
+            { "name": "Other", "tip": "Add to filters" },
+            { "name": "Crypto", "tip": "Add to filters" },
+            { "name": "Finance", "tip": "Add to filters" }
+        ],
+
+        "responsibilities": [
+            "Perform simple trading operations under the guidance of a mentor.",
+            "Execution and support of trading operations on digital markets.",
+            "Tracking asset dynamics and market trends.",
+            "Maintaining internal records on transactions and statistics.",
+            "Analyzing market data, news, and charts for decision-making.",
+            "Work with analytical tools and participate in discussions with a team of traders.",
+            "The gradual formation and improvement of your own trading strategy."
+        ],
+
+        "offer": [
+            "Working for a young and growing international company.",
+            "Remote format — you can work from anywhere in the world.",
+            "Flexible schedule — up to 20 hours per week, convenient to combine with study or main activity.",
+            "Learning from scratch — all processes and trading tools are mastered with a mentor.",
+            "Access to real trading environments and current market data.",
+            "Growth possibilities — after training you move to the next level of tasks.",
+            "Support at every stage — you will always have a mentor and experienced traders."
+        ],
+
+        "benefits": [
+            "⏰ Async",
+            "🏖 Paid time off",
+            "📆 4 day workweek",
+            "📚 Learning budget",
+            "🥧 Pay in crypto"
+        ]
+    },
+    {
+        "logo": "images/lance-bridge.webp",
+        "title": "STILL HIRING Virtual Assistant $1k Weekly Pay",
+        "company": "Lance Bridges",
+        "desc": "Lance Bridges Estimate and Quotation Company DBA Best Estimate Pro",
+        "location": "🇺🇸 United States",
+        "salary": "💰 $90k - $140k",
+        "cardType": "yellow",
+        "posted": "29d",
+        "verified": false,
+        "isAd": false,
+
+        "tap": [
+            { "name": "Sales", "tip": "Add to filters" },
+            { "name": "Marketing", "tip": "Add to filters" },
+            { "name": "Admin", "tip": "Add to filters" }
+        ]
+    },
+    {
+        "logo": "images/a_size.webp",
+        "title": "Senior Marketing Manager Paid Ads",
+        "company": "Acebet.com",
+        "desc": "Acebet.com",
+        "location": "🌏 Worldwide",
+        "salary": "💰 $200k - $500k",
+        "cardType": "yellow",
+        "posted": "29d",
+        "verified": false,
+        "isAd": false,
+        "tap": [
+            { "name": "Marketing", "tip": "Add to filters" }
+        ]
+    },
+    {
+        "title": "Strategic Live Casino Manager",
+        "company": "ARRISE",
+        "letterLogo": "A",
+        "isNew": true,
+        "location": "🌍 Probably worldwide",
+        "salary": "💰 Upgrade to Premium to se...",
+        "cardType": "white",
+        "posted": "4h",
+        "tap": [
+            { "name": "Manager", "tip": "Add to filters" },
+            { "name": "Training", "tip": "Add to filters" },
+            { "name": "Gaming", "tip": "Add to filters" }
+        ]
+    },
+    {
+        "title": "Implementation Specialist",
+        "company": "Nest Veterinary",
+        "logo": "images/logo1.webp",
+        "logoClass": "job1",
+        "isNew": true,
+        "location": "United States",
+        "salary": "💰 Upgrade to Premium to see...",
+        "cardType": "white",
+        "posted": "4h",
+        "tap": [
+            { "name": "SaaS", "tip": "Add to filters" },
+            { "name": "System", "tip": "Add to filters" },
+            { "name": "Training", "tip": "Add to filters" }
+        ]
+    },
+    {
+        "title": "PointClickCare Associate Data Scientist",
+        "company": "PointClickCare",
+        "logo": "images/point_click_care.webp",
+        "logoClass": "job1",
+        "isNew": true,
+        "noBg": true,
+        "location": "🌍 Probably worldwide",
+        "salary": "💰 Upgrade to Premium to see...",
+        "cardType": "white",
+        "posted": "4h",
+        "tap": [
+            { "name": "Analyst", "tip": "Add to filters" },
+            { "name": "Health", "tip": "Add to filters" },
+            { "name": "Healthcare", "tip": "Add to filters" }
+        ]
+    },
+    {
+        "title": "Unlock your remote career potential with Remote OK Premium",
+        "desc": "Get exclusive access and be the first to apply to <strong>100,000+ remote <br>jobs</strong> from <strong>10,000+ top companies</strong> and land your dream remote <br>position!",
+        "img": "images/laptop_man.avif",
+        "rating": "4.8/5 from 10,000+ reviews",
+        "stars": "★★★★★",
+        "btnText": "Get instant access",
+        "cardType": "promotion"
+    },
+    {
+        "title": "Senior Backend Engineer Content",
+        "company": "onX",
+        "logo": "images/on_x.webp",
+        "logoClass": "job1",
+        "isNew": true,
+        "noBg": true,
+        "location": "Bozeman",
+        "salary": "💰 Upgrade to Premium to see...",
+        "cardType": "white",
+        "posted": "4h",
+        "tap": [
+            { "name": "Analyst", "tip": "Add to filters" },
+            { "name": "Health", "tip": "Add to filters" },
+            { "name": "Healthcare", "tip": "Add to filters" }
+        ]
+    },
+    {
+        "title": "Senior Sales Enablement Program Manager",
+        "company": "ChowNow",
+        "logo": "images/chow-now.webp",
+        "logoClass": "job1",
+        "isNew": true,
+        "noBg": true,
+        "location": "Biston",
+        "salary": "💰 Upgrade to Premium to see...",
+        "cardType": "white",
+        "posted": "4h",
+        "tap": [
+            { "name": "Manager", "tip": "Add to filters" },
+            { "name": "Design", "tip": "Add to filters" },
+            { "name": "SaaS", "tip": "Add to filters" }
+        ]
+    },
+    {
+        "title": "Technical Support Engineer EMEA",
+        "company": "Chainguard",
+        "logo": "images/chainguard.webp",
+        "logoClass": "job1",
+        "isNew": true,
+        "noBg": true,
+        "location": "⏰ Contractor",
+        "salary": "💰 Upgrade to Premium to see...",
+        "cardType": "white",
+        "posted": "4h",
+        "tap": [
+            { "name": "Analyst", "tip": "Add to filters" },
+            { "name": "Health", "tip": "Add to filters" },
+            { "name": "Healthcare", "tip": "Add to filters" }
+        ]
+    }
+]

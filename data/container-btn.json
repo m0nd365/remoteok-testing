@@ -1,0 +1,11 @@
+[
+    {
+        "name": "Post a remote job →",
+        "class": "btn btn-post-a-job",
+        "link": "pages/post-jobs.html"
+    },
+    {
+        "name": "Hide this",
+        "class": "btn post-jobs1"
+    }
+]

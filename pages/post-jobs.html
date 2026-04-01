@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html lang="en" class="main-website">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/post-jobs.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Remote Post a Job</title>
+</head>
+<body>
+
+    <!-- Logo-Left-Bar -->
+    <div class="top-bar">
+        <a href="../index.html" class="remoteok-logo">
+            <h2>
+                <span class="pacifico">remote</span>
+                <span class="ok">OK
+                    <span class="trademark">®</span>
+                </span>
+            </h2>
+        </a>
+
+        <h1 class="top-text-center">
+            <a href="../index.html" class="hire" > Hire remotely </a>
+        </h1>
+
+        <a href="#" class="btn">Buy a bundle →</a>
+    </div>
+    <!-- //Logo-Left-Bar -->
+
+
+    <div class="buy-bundle">
+		⛳️ Save up to 50% when buying multiple job posts — 
+        <a href="#">Buy a bundle →</a>
+    </div>
+
+
+    <!-- Whole-Box -->
+    <div class="main-box">
+        <!-- Left-Box -->
+        <div class="left">
+            <!-- Let's Start -->
+            <div class="main-group">
+                <div class="group-heading"> Let's start </div>
+
+                <div>
+                    <span class="head">Position*</span>
+                    <input type="text" name="position" class="position-input" placeholder="Position" maxlength="60" value>
+                    <span class="info">
+                        Please specify as single job position like "Marketing Manager" or "Node JS Developer", not a sentence like "Looking for PM / Biz Dev / Manager". We know your job is important but please DO NOT WRITE IN FULL CAPS. If posting multiple roles, please create multiple job posts. A job post is limited to a single job. We only allow real jobs, absolutely no MLM-type courses "learn how to work online" please.
+                    </span>
+                </div>
+
+                <div>
+                    <span class="head">Company name*</span>
+                    <input type="text" name="company" class="company-input" placeholder="Company name" value>
+                    <span class="info">
+                        Your company's brand/trade name: without Inc., Ltd., B.V., Pte., etc.
+                    </span>
+                </div>
+
+                <div class="job-description" id="job-description">
+                    <span class="head" style="display: flex; align-items: flex-end; justify-content: space-between;">
+                        <span>Job description*</span>
+                        <button type="button" class="job-description-ai">✨ Write with AI</button>
+                    </span>
+
+                    <textarea name="description" class="description" aria-hidden="true" style="display: none;"></textarea>
+                    <div class="text text-input" aria-disabled="false">
+                        <div class="text-editor-container">
+                            <div class="text-editor-header">
+                                <div class="text-toolbar-overlord">
+                                    <div class="text-toolbar-primary">
+                                        <div class="text-toolbar-group" tabindex="-1">
+                                            <button type="button" title="Undo" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M9 10h6c2.21 0 4 1.79 4 4s-1.79 4-4 4h-3v2h3c3.31 0 6-2.69 6-6s-2.69-6-6-6H9V4L3 9l6 5z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+
+                                            <button type="button" title="Redo" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M9 20h3v-2H9c-2.21 0-4-1.79-4-4s1.79-4 4-4h6v4l6-5-6-5v4H9c-3.31 0-6 2.69-6 6s2.69 6 6 6"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+                                        </div>
+
+                                        <div class="text-toolbar-group" tabindex="-1">
+                                            <button type="button" title="Undo" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M13 4.5H7c-.83 0-1.5.67-1.5 1.5v12c0 .83.67 1.5 1.5 1.5h6.5c2.48 0 4.5-2.02 4.5-4.5 0-1.3-.56-2.46-1.44-3.28.58-.76.94-1.69.94-2.72 0-2.48-2.02-4.5-4.5-4.5m0 3c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5H8.5v-3zm.5 9h-5v-3h5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+
+                                            <button type="button" title="Redo" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M19 4H9v2h3.67L9.25 18H5v2h10v-2h-3.67l3.42-12H19z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+                                        </div>
+
+                                        <div class="text-toolbar-group" tabindex="-1">
+                                            <button type="button" title="bold" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M4 13h5v4h2V7H9v4H4V7H2v10h2zm18 2h-3V7h-1.41l-3.3 3.29 1.42 1.42 1.29-1.3V15h-3v2h8z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+
+                                            <button type="button" title="italic" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M4 13h5v4h2V7H9v4H4V7H2v10h2zm9-4h7v2h-5c-1.1 0-2 .9-2 2v2c0 1.1.9 2 2 2h7v-2h-7v-2h5c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2h-7z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+                                        </div>
+
+                                        <div class="text-toolbar-group" tabindex="-1">
+                                            <button type="button" title="heading1" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M8 11h13v2H8zm0-5h13v2H8zm0 10h13v2H8zM3 5.5h3v3H3zm0 5h3v3H3zm0 5h3v3H3z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+
+                                            <button type="button" title="heading2" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M3 16h2v.5H3v1h2v.5H3v1h3v-4H3zM4 6h1v3h1V5H4zm-1 5h2v.5H3V14h3v-1H4v-.5h2V10H3zm5 0h13v2H8zm0-5h13v2H8zm0 10h13v2H8z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+                                        </div>
+
+
+                                        <div class="text-toolbar-group" tabindex="-1">
+                                            <button type="button" title="increase-indent" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M11 15h10v2H11zm-8 4h18v2H3zm8-8h10v2H11zm0-4h10v2H11zM3 3h18v2H3zm0 9 6 4V8z"></path>
+                                                        </svg>
+                                                </span>
+                                            </button>
+
+                                            <button type="button" title="decrease-indent" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M11 15h10v2H11zm-8 4h18v2H3zm8-8h10v2H11zm0-4h10v2H11zM3 3h18v2H3zm0 5v8l6-4z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+                                        </div>
+
+                                        <button type="button" title="link" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                            <span class="text-icon text-btn-icon-wrap">
+                                                <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                    fill="currentColor" viewBox="0 0 24 24" >
+                                                    <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                    <path d="M9.88 18.36a3 3 0 0 1-4.24 0 3 3 0 0 1 0-4.24l2.83-2.83-1.41-1.41-2.83 2.83a5.003 5.003 0 0 0 0 7.07c.98.97 2.25 1.46 3.54 1.46s2.56-.49 3.54-1.46l2.83-2.83-1.41-1.41-2.83 2.83Zm2.83-14.14L9.88 7.05l1.41 1.41 2.83-2.83a3 3 0 0 1 4.24 0 3 3 0 0 1 0 4.24l-2.83 2.83 1.41 1.41 2.83-2.83a5.003 5.003 0 0 0 0-7.07 5.003 5.003 0 0 0-7.07 0Z"></path><path d="m16.95 8.46-.71-.7-.7-.71-4.25 4.24-4.24 4.25.71.7.7.71 4.25-4.24z"></path>
+                                                </svg>
+                                            </span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <span class="head">Employment type*</span>
+                        <select class="select-time">
+                            <option value="full_time">Full-time</option>
+                            <option value="part_time">Part-time</option>
+                            <option value="contractor">Contractor</option>
+                            <option value="temporary">Temporary</option>
+                            <option value="intern">Internship</option>
+                            <option value="intern">Per diem</option>
+                            <option value="volunteer">Volunteer</option>
+                            <option value="onsite">Onsite</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <span class="head">Primary tag</span>
+                        <select class="select-primary">
+                            <option value>Select a primary tag</option>
+                            <option value="dev">Software Development</option>
+                            <option value="customer_support">Customer Support</option>
+                            <option value="sales">Sales</option>
+                            <option value="marketing">Marketing</option>
+                            <option value="design">Design</option>
+                            <option value="front_end">Front End</option>
+                            <option value="backend">Back End</option>
+                            <option value="legal">Legal</option>
+                            <option value="testing">Testing</option>
+                            <option value="quality_assurance">Quality Assurance</option>
+                            <option value="non_tech">Non-Tech</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <span class="info">
+                            This primary tag shows first and increases visibility in the main sections. Your job is shown on every page that is tagged with though. E.g. if you tag it as PHP, it shows for Remote PHP Jobs etc.
+                        </span>
+                    </div>
+
+                    <div>
+                        <span class="head"> Tags, keywords or stack* </span>
+            
+                        <div class="text-wrapper">
+                            <div class="text-control">
+                                <input tabindex="-1" id="select-tags-text-control" placeholder="Type a tag or keyword to search and add it">
+                                <div class="text-dropdown">
+                                    <div class="text-dropdown-content" tabindex="0">
+                                        <div class="menu-item">🎧 Support</div>
+                                        <div class="menu-item">🤓 Engineer</div>
+                                        <div class="menu-item">🤓 Software</div>
+                                        <div class="menu-item">👵 Senior</div>
+                                        <div class="menu-item">🛠 Technical</div>
+                                        <div class="menu-item">💼 Management</div>
+                                        <div class="menu-item">🚀 Growth</div>
+                                        <div class="menu-item">👩‍✈️ Lead</div>
+                                        <div class="menu-item">🤓 Engineering</div>
+                                        <div class="menu-item">🎨 Design</div>
+                                        <div class="menu-item">💼 Manager</div>
+                                        <div class="menu-item">💼 Sales</div>
+                                        <div class="menu-item">💰 Financial</div>
+                                        <div class="menu-item">🚥 Marketing</div>
+                                        <div class="menu-item">🔑 Security</div>
+                                        <div class="menu-item">♾️ Operations</div>
+                                        <div class="menu-item">☁️ Cloud</div>
+                                        <div class="menu-item">♾️ System</div>
+                                        <div class="menu-item">♾️ Operational</div>
+                                        <div class="menu-item">💼 Strategy</div>
+                                        <div class="menu-item">💼 Leader</div>
+                                        <div class="menu-item">🤓 Code</div>
+                                        <div class="menu-item">🔌 Non Tech</div>
+                                        <div class="menu-item">👨‍🏫 Training</div>
+                                        <div class="menu-item">✍️ Content</div>
+                                        <div class="menu-item">💼 Executive</div>
+                                        <div class="menu-item">👩‍🔬 Analytics</div>
+                                        <div class="menu-item">🤓 Web</div>
+                                        <div class="menu-item">📦 SaaS</div>
+                                        <div class="menu-item">💉 Healthcare</div>
+                                        <div class="menu-item">🍑 Backend</div>
+                                        <div class="menu-item">🤓 Developer</div>
+                                        <div class="menu-item">🧪 Testing</div>
+                                        <div class="menu-item">💰 Finance</div>
+                                        <div class="menu-item">👨‍🏫 Education</div>
+                                        <div class="menu-item">🏅 Crypto</div>
+                                        <div class="menu-item">♾️ Director</div>
+                                        <div class="menu-item">🎒 Travel</div>
+                                        <div class="menu-item">🤖 API</div>
+                                        <div class="menu-item">⏰ Full Time</div>
+                                        <div class="menu-item">🐀 Go</div>
+                                        <div class="menu-item">♾️ Reliability</div>
+                                        <div class="menu-item">📦 Architect</div>
+                                        <div class="menu-item">🎯 Recruitment</div>
+                                        <div class="menu-item">📱 Mobile</div>
+                                        <div class="menu-item">📼 Video</div>
+                                        <div class="menu-item">🤔 Analyst</div>
+                                        <div class="menu-item">♾️ DevOps</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <span class="info">
+                                Short tags are preferred. Use tags like industry and tech stack. The first 3 or 4 tags are shown on the site, the other tags aren't but the job will be shown on each tag specific page (like /remote-react-jobs). We also sometimes generate tags automatically after you post/edit to supplement.
+                            </span>
+                        </div>
+
+                        <div>
+                            <span class="head">Job is restricted to locations? 
+                                <span class="badge">New</span>
+                            </span>
+                            
+                            <div class="text-wrapper">
+                                <div class="text-control">
+                                    <input tabindex="-1" id="select-tags-text-control1" placeholder="Type a location this job is restricted to like Worldwide, Europe, or Netherlands">
+                                    <div class="text-dropdown">
+                                        <div class="text-dropdown-content" tabindex="0">
+                                            <div class="menu-item"><span style="font-size: 11px; font-weight: bold;">REGIONS</span></div>
+                                            <div class="menu-item">🦁 Africa</div>
+                                            <div class="menu-item">⛩️ Asia</div>
+                                            <div class="menu-item" data-location="Europe">🇪🇺 Europe</div>
+                                            <div class="menu-item">💃 Latin America</div>
+                                            <div class="menu-item">🕌 Middle East</div>
+                                            <div class="menu-item">🏔️ North America</div>
+                                            <div class="menu-item">🌊 Oceania</div>
+                                            <div class="menu-item">🌎 Worldwide</div>
+                                            <div class="menu-item"><span style="font-size: 11px; font-weight: bold;">COUNTRIES</span></div>
+                                            <div class="menu-item" data-location="CA"> 🇨🇦 Canada</div>
+                                            <div class="menu-item" data-location="UK"> 🇬🇧 United Kingdom</div>
+                                            <div class="menu-item" data-location="AU"> 🇦🇺 Australia</div>
+                                            <div class="menu-item" data-location="NZ"> 🇳🇿 New Zealand</div>
+                                            <div class="menu-item" data-location="IN"> 🇮🇳 India</div>
+                                            <div class="menu-item" data-location="PT"> 🇵🇹 Portugal</div>
+                                            <div class="menu-item" data-location="DE"> 🇩🇪 Germany</div>
+                                            <div class="menu-item" data-location="NL"> 🇳🇱 Netherlands</div>
+                                            <div class="menu-item" data-location="SG"> 🇸🇬 Singapore</div>
+                                            <div class="menu-item" data-location="FR"> 🇫🇷 France</div>
+                                            <div class="menu-item" data-location="HK"> 🇭🇰 Hong Kong</div>
+                                            <div class="menu-item" data-location="BR"> 🇧🇷 Brazil</div>
+                                            <div class="menu-item" data-location="GR"> 🇬🇷 Greece</div>
+                                            <div class="menu-item" data-location="AE"> 🇦🇪 United Arab Emirates</div>
+                                            <div class="menu-item" data-location="SE"> 🇸🇪 Sweden</div>
+                                            <div class="menu-item" data-location="PL"> 🇵🇱 Poland</div>
+                                            <div class="menu-item" data-location="ES"> 🇪🇸 Spain</div>
+                                            <div class="menu-item" data-location="MX"> 🇲🇽 Mexico</div>
+                                            <div class="menu-item" data-location="UA"> 🇺🇦 Ukraine</div>
+                                            <div class="menu-item" data-location="JP"> 🇯🇵 Japan</div>
+                                            <div class="menu-item" data-location="CZ"> 🇨🇿 Czechia</div>
+                                            <div class="menu-item" data-location="RU"> 🇷🇺 Russia</div>
+                                            <div class="menu-item" data-location="IL"> 🇮🇱 Israel</div>
+                                            <div class="menu-item" data-location="FI"> 🇫🇮 Finland</div>
+                                            <div class="menu-item" data-location="CN"> 🇨🇳 China</div>
+                                            <div class="menu-item" data-location="ID"> 🇮🇩 Indonesia</div>
+                                            <div class="menu-item" data-location="AF"> 🇦🇫 Afghanistan</div>
+                                            <div class="menu-item" data-location="AL"> 🇦🇱 Albania</div>
+                                            <div class="menu-item" data-location="DZ"> 🇩🇿 Algeria</div>
+                                            <div class="menu-item" data-location="AS"> 🇦🇸 American Samoa</div>
+                                            <div class="menu-item" data-location="AD"> 🇦🇩 Andorra</div>
+                                            <div class="menu-item" data-location="AO"> 🇦🇴 Angola</div>
+                                            <div class="menu-item" data-location="AI"> 🇦🇮 Anguilla</div>
+                                            <div class="menu-item" data-location="AQ"> 🇦🇶 Antarctica</div>
+                                            <div class="menu-item" data-location="AG"> 🇦🇬 Antigua and Barbuda</div>
+                                            <div class="menu-item" data-location="AR"> 🇦🇷 Argentina</div>
+                                            <div class="menu-item" data-location="AM"> 🇦🇲 Armenia</div>
+                                            <div class="menu-item" data-location="AW"> 🇦🇼 Aruba</div>
+                                            <div class="menu-item" data-location="AT"> 🇦🇹 Austria</div>
+                                            <div class="menu-item" data-location="AZ"> 🇦🇿 Azerbaijan</div>
+                                            <div class="menu-item" data-location="BS"> 🇧🇸 The Bahamas</div>
+                                            <div class="menu-item" data-location="BH"> 🇧🇭 Bahrain</div>
+                                            <div class="menu-item" data-location="BD"> 🇧🇩 Bangladesh</div>
+                                            <div class="menu-item" data-location="BB"> 🇧🇧 Barbados</div>
+                                            <div class="menu-item" data-location="BY"> 🇧🇾 Belarus</div>
+                                            <div class="menu-item" data-location="BE"> 🇧🇪 Belgium</div>
+                                            <div class="menu-item" data-location="BZ"> 🇧🇿 Belize</div>
+                                            <div class="menu-item" data-location="BJ"> 🇧🇯 Benin</div>
+                                            <div class="menu-item" data-location="BM"> 🇧🇲 Bermuda</div>
+                                            <div class="menu-item" data-location="BT"> 🇧🇹 Bhutan</div>
+                                            <div class="menu-item" data-location="BO"> 🇧🇴 Bolivia</div>
+                                            <div class="menu-item" data-location="BA"> 🇧🇦 Bosnia</div>
+                                            <div class="menu-item" data-location="BW"> 🇧🇼 Botswana</div>
+                                            <div class="menu-item" data-location="BV"> 🇧🇻 Bouvet Island</div>
+                                            <div class="menu-item" data-location="IO"> 🇮🇴 British Indian Ocean Territory</div>
+                                            <div class="menu-item" data-location="BN"> 🇧🇳 Brunei</div>
+                                            <div class="menu-item" data-location="BG"> 🇧🇬 Bulgaria</div>
+                                            <div class="menu-item" data-location="BF"> 🇧🇫 Burkina Faso</div>
+                                            <div class="menu-item" data-location="BI"> 🇧🇮 Burundi</div>
+                                            <div class="menu-item" data-location="KH"> 🇰🇭 Cambodia</div>
+                                            <div class="menu-item" data-location="CM"> 🇨🇲 Cameroon</div>
+                                            <div class="menu-item" data-location="CV"> 🇨🇻 Cape Verde</div>
+                                            <div class="menu-item" data-location="KY"> 🇰🇾 Cayman Islands</div>
+                                            <div class="menu-item" data-location="CF"> 🇨🇫 Central African Republic</div>
+                                            <div class="menu-item" data-location="TD"> 🇹🇩 Chad</div>
+                                            <div class="menu-item" data-location="CL"> 🇨🇱 Chile</div>
+                                            <div class="menu-item" data-location="CX"> 🇨🇽 Christmas Island</div>
+                                            <div class="menu-item" data-location="CC"> 🇨🇨 Cocos Islands</div>
+                                            <div class="menu-item" data-location="CO"> 🇨🇴 Colombia</div>
+                                            <div class="menu-item" data-location="KM"> 🇰🇲 Comoros</div>
+                                            <div class="menu-item" data-location="CG"> 🇨🇬 Congo</div>
+                                            <div class="menu-item" data-location="CD"> 🇨🇩 DR Congo</div>
+                                            <div class="menu-item" data-location="CK"> 🇨🇰 Cook Islands</div>
+                                            <div class="menu-item" data-location="CR"> 🇨🇷 Costa Rica</div>
+                                            <div class="menu-item" data-location="HR"> 🇭🇷 Croatia</div>
+                                            <div class="menu-item" data-location="CU"> 🇨🇺 Cuba</div>
+                                            <div class="menu-item" data-location="CW"> 🇨🇼 Curaçao</div>
+                                            <div class="menu-item" data-location="CY"> 🇨🇾 Cyprus</div>
+                                            <div class="menu-item" data-location="DK"> 🇩🇰 Denmark</div>
+                                            <div class="menu-item" data-location="DJ"> 🇩🇯 Djibouti</div>
+                                            <div class="menu-item" data-location="DM"> 🇩🇲 Dominica</div>
+                                            <div class="menu-item" data-location="DO"> 🇩🇴 Dominican Republic</div>
+                                            <div class="menu-item" data-location="EC"> 🇪🇨 Ecuador</div>
+                                            <div class="menu-item" data-location="EG"> 🇪🇬 Egypt</div>
+                                            <div class="menu-item" data-location="SV"> 🇸🇻 El Salvador</div>
+                                            <div class="menu-item" data-location="GQ"> 🇬🇶 Equatorial Guinea</div>
+                                            <div class="menu-item" data-location="ER"> 🇪🇷 Eritrea</div>
+                                            <div class="menu-item" data-location="EE"> 🇪🇪 Estonia</div>
+                                            <div class="menu-item" data-location="ET"> 🇪🇹 Ethiopia</div>
+                                            <div class="menu-item" data-location="FK"> 🇫🇰 Falkland Islands</div>
+                                            <div class="menu-item" data-location="FO"> 🇫🇴 Faroe Islands</div>
+                                            <div class="menu-item" data-location="FJ"> 🇫🇯 Fiji</div>
+                                            <div class="menu-item" data-location="GF"> 🇬🇫 French Guiana</div>
+                                            <div class="menu-item" data-location="TL"> 🇹🇱 East Timor</div>
+                                            <div class="menu-item" data-location="TF"> 🇹🇫 French Southern Territories</div>
+                                            <div class="menu-item" data-location="GA"> 🇬🇦 Gabon</div>
+                                            <div class="menu-item" data-location="GM"> 🇬🇲 Gambia</div>
+                                            <div class="menu-item" data-location="GE"> 🇬🇪 Georgia</div>
+                                            <div class="menu-item" data-location="GH"> 🇬🇭 Ghana</div>
+                                            <div class="menu-item" data-location="GI"> 🇬🇮 Gibraltar</div>
+                                            <div class="menu-item" data-location="GL"> 🇬🇱 Greenland</div>
+                                            <div class="menu-item" data-location="GD"> 🇬🇩 Grenada</div>
+                                            <div class="menu-item" data-location="GP"> 🇬🇵 Guadeloupe</div>
+                                            <div class="menu-item" data-location="GU"> 🇬🇺 Guam</div>
+                                            <div class="menu-item" data-location="GT"> 🇬🇹 Guatemala</div>
+                                            <div class="menu-item" data-location="GG"> 🇬🇬 Guernsey</div>
+                                            <div class="menu-item" data-location="GN"> 🇬🇳 Guinea</div>
+                                            <div class="menu-item" data-location="GW"> 🇬🇼 Guinea Bissau</div>
+                                            <div class="menu-item" data-location="GY"> 🇬🇾 Guyana</div>
+                                            <div class="menu-item" data-location="HT"> 🇭🇹 Haiti</div>
+                                            <div class="menu-item" data-location="HM"> 🇲🇩 Heard Island and McDonald Islands</div>
+                                            <div class="menu-item" data-location="HN"> 🇭🇳 Honduras</div>
+                                            <div class="menu-item" data-location="HU"> 🇭🇺 Hungary</div>
+                                            <div class="menu-item" data-location="IS"> 🇮🇸 Iceland</div>
+                                            <div class="menu-item" data-location="IR"> 🇮🇷 Iran</div>
+                                            <div class="menu-item" data-location="IQ"> 🇮🇶 Iraq</div>
+                                            <div class="menu-item" data-location="IE"> 🇮🇪 Ireland</div>
+                                            <div class="menu-item" data-location="IM"> 🇮🇲 Isle of Man</div>
+                                            <div class="menu-item" data-location="IT"> 🇮🇹 Italy</div>
+                                            <div class="menu-item" data-location="CI"> 🇨🇮 Cote d'Ivoire</div>
+                                            <div class="menu-item" data-location="JM"> 🇯🇲 Jamaica</div>
+                                            <div class="menu-item" data-location="JE"> 🇯🇪 Jersey</div>
+                                            <div class="menu-item" data-location="JO"> 🇯🇴 Jordan</div>
+                                            <div class="menu-item" data-location="XK"> 🇽🇰 Kosovo</div>
+                                            <div class="menu-item" data-location="KZ"> 🇰🇿 Kazakhstan</div>
+                                            <div class="menu-item" data-location="KE"> 🇰🇪 Kenya</div>
+                                            <div class="menu-item" data-location="KI"> 🇰🇮 Kiribati</div>
+                                            <div class="menu-item" data-location="KP"> 🇰🇵 North Korea</div>
+                                            <div class="menu-item" data-location="KR"> 🇰🇷 South Korea</div>
+                                            <div class="menu-item" data-location="Kurdistan"> 🏴 Kurdistan</div>
+                                            <div class="menu-item" data-location="KW"> 🇰🇼 Kuwait</div>
+                                            <div class="menu-item" data-location="KG"> 🇰🇬 Kyrgyzstan</div>
+                                            <div class="menu-item" data-location="LA"> 🇱🇦 Laos</div>
+                                            <div class="menu-item" data-location="LV"> 🇱🇻 Latvia</div>
+                                            <div class="menu-item" data-location="LB"> 🇱🇧 Lebanon</div>
+                                            <div class="menu-item" data-location="LS"> 🇱🇸 Lesotho</div>
+                                            <div class="menu-item" data-location="LR"> 🇱🇷 Liberia</div>
+                                            <div class="menu-item" data-location="LY"> 🇱🇾 Libya</div>
+                                            <div class="menu-item" data-location="LI"> 🇱🇮 Liechtenstein</div>
+                                            <div class="menu-item" data-location="LT"> 🇱🇹 Lithuania</div>
+                                            <div class="menu-item" data-location="LU"> 🇱🇺 Luxembourg</div>
+                                            <div class="menu-item" data-location="MO"> 🇲🇴 Macau</div>
+                                            <div class="menu-item" data-location="MK"> 🇲🇰 North Macedonia</div>
+                                            <div class="menu-item" data-location="MG"> 🇲🇬 Madagascar</div>
+                                            <div class="menu-item" data-location="MW"> 🇲🇼 Malawi</div>
+                                            <div class="menu-item" data-location="MY"> 🇲🇾 Malaysia</div>
+                                            <div class="menu-item" data-location="MV"> 🇲🇻 Maldives</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <span class="info">
+                                    If you'd only like to hire people from a specific location or timezone this remote job is restricted to (e.g. Europe, United States or Japan). If not restricted, please leave it as "Worldwide". The less restricted this is, the more applicants you will get. Keeping it "Worldwide" is highly recommended as you'll have access to a worldwide pool of talent. 
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- //Let's Start -->
+
+
+            <!-- Design Job Post -->
+            <div class="main-group group-layout">
+                <div class="group-heading">Design your job post</div>
+
+                <p class="show-logo">
+                    <input type="checkbox" name="show-logo" class="input-show">
+                    <span class="span-show">Show my ⭐️ company logo besides my post 
+                        <span class="show-price">(+$44</span>)
+                        <span class="show-view" title="Based on previous job post data compared to a regular job post"> 2x more views </span>
+                    </span>
+                </p>
+
+                <p class="show-email">
+                    <input type="checkbox" name="show-logo" class="input-show">
+                    <span class="span-email">Email blast my job post to 
+                        <span>📮2,309,968</span> remote candidates
+                        <span class="show-price">(+$89</span>)
+                        <span class="show-view" title="Based on previous job post data compared to a regular job post"> 3x more views </span>
+                    </span>
+                </p>
+
+                <p class="show-dicectory">
+                    <input type="checkbox" name="show-logo" class="input-show">
+                    <span class="span-directory">Get auto matched with suitable applicants from our 
+                        <a href="#">directory of  remote workers</a>
+                    </span>
+                </p>
+
+                <p class="show-link">
+                    <input type="checkbox" name="show-logo" class="input-show">
+                    <span class="span-link">Create a
+                        <img src="../images/qr_icon1.png" alt="QR-link"> QR-code short link for your post like 
+                        <a href="#">rok.co/5r</a> to share easily
+                        <span class="show-link-price">(+$44</span>)
+                    </span>
+                </p>
+
+                <p class="show-highlight">
+                    <input type="checkbox" name="show-logo" class="input-show">
+                    <span class="span-highlight">Highlight your post in ⚠️ yellow
+                        <span class="show-price">(+$49</span>)
+                        <span class="show-view" title="Based on previous job post data compared to a regular job post"> 2x more views </span>
+                    </span>
+                </p>
+
+                <p class="show-sticky-day">
+                    <input type="checkbox" name="show-logo" class="input-show">
+                    <span class="span-show-logo">Sticky your post so it stays on 📌  top of the frontpage for ⏰ 24 hours 
+                        <span class="show-price">(+$89</span>)
+                        <span class="show-view" title="Based on previous job post data compared to a regular job post"> 2x more views </span>
+                    </span>
+                </p>
+
+                <p class="show-sticky-week">
+                    <input type="checkbox" name="show-logo" class="input-show">
+                    <span class="span-show-logo">Sticky your post so it stays on 📌  top of the frontpage for 🗓 1 entire week 
+                        <span class="show-price">(+$179</span>)
+                        <span class="show-view" title="Based on previous job post data compared to a regular job post"> 6x more views </span>
+                    </span>
+                </p>
+
+                <p class="show-sticky-month">
+                    <input type="checkbox" name="show-logo" class="input-show">
+                    <span class="span-show-logo">Sticky your post so it stays on 📌  top of the frontpage for 🗓 1 entire month
+                        <span class="show-price">(+$537</span>)
+                        <span class="show-view" title="Based on previous job post data compared to a regular job post"> 9x more views </span>
+                    </span>
+                </p>
+
+                <p class="show-geolook">
+                    <input type="checkbox" name="show-logo" class="input-show">
+                    <span class="span-show-logo">Geolock your post for people only in the location it's restricted to above and block applicants from elsewhere
+                        <span class="show-logo-price">(+$89</span>)
+                    </span>
+                </p>
+
+
+                <p class="views-row">
+                    Expected views
+                    <input readonly placeholder="2,272" type="text" class="input-views">
+                    Expected clicks 
+                    <input readonly placeholder="256" type="text" class="input-views">
+                </p>
+
+                <div class="info">
+                    Pricing of job posts and extra features is dynamic and may change based on how many jobs are posted every week, for example to avoid too many sticky jobs at one time. Sticky posts are limited to max 2 per company at one time. Job posts are a) published for 30 days, b) cannot be refunded, and c) renew automatically after 30 days unless you 1) disable auto renew after posting on the edit page, or 2) close your job post on the edit page. We send a reminder 7 days by email before renewing. Renewing is the same price as the original job post for 30 days. If you buy a bundle, the discounted single job post price is used to renew. Automatic renewals can be self-refunded within 7 days after renewing with the link in the email.
+                </div>
+            </div>
+            <!-- //Design Job Post -->
+
+
+            <!-- Job Details -->
+            <div class="main-group group-jobs">
+                <div class="group-heading">Job details</div>
+                <div>
+                    <span class="head">Company logo (.JPG or .PNG, square or round)</span>
+                    <div class="logo-box">
+                        <p> 💾 Upload </p>
+                        <input type="file" name="logo-box" class="input-logo">
+                    </div>
+                </div>
+
+                <p class="highlight-color">
+                    <input type="checkbox" class="input-show">
+                    <span class="span-highlight-color">Highlight with your company's 🌈 brand color
+                        <span class="highlight-color-price">(+$499</span>) &nbsp;&nbsp;👉&nbsp;&nbsp;
+                    </span>
+                    <input type="color" name="highlight-color" class="input-highlight-color" value="#fff38f">
+                    <span class="show-view" title="Based on previous job post data compared to a regular job post"> &nbsp;3x more views </span>
+                </p>
+
+                <div>
+                    <span class="head">
+                        Annual Salary or Compensation in USD (Gross, Annualized, Full-Time-Equivalent (FTE) in USD equivalent)*
+                    </span>
+                    <div class="salary-row">
+                    <select class="min-salary">
+                        <option>Minimum per year</option>
+                        <option value="10000">USD 10,000 per year</option>
+                        <option value="20000">USD 20,000 per year</option>
+                        <option value="30000">USD 30,000 per year</option>
+                        <option value="40000">USD 40,000 per year</option>
+                        <option value="50000">USD 50,000 per year</option>
+                        <option value="60000">USD 60,000 per year</option>
+                        <option value="70000">USD 70,000 per year</option>
+                        <option value="80000">USD 80,000 per year</option>
+                        <option value="90000">USD 90,000 per year</option>
+                        <option value="100000">USD 100,000 per year</option>
+                        <option value="110000">USD 110,000 per year</option>
+                        <option value="120000">USD 120,000 per year</option>
+                        <option value="130000">USD 130,000 per year</option>
+                        <option value="140000">USD 140,000 per year</option>
+                        <option value="150000">USD 150,000 per year</option>
+                        <option value="160000">USD 160,000 per year</option>
+                        <option value="170000">USD 170,000 per year</option>
+                        <option value="180000">USD 180,000 per year</option>
+                        <option value="190000">USD 190,000 per year</option>
+                        <option value="200000">USD 200,000 per year</option>
+                        <option value="210000">USD 210,000 per year</option>
+                        <option value="220000">USD 220,000 per year</option>
+                        <option value="230000">USD 230,000 per year</option>
+                        <option value="240000">USD 240,000 per year</option>
+                        <option value="250000">USD 250,000 per year</option>
+                        <option value="260000">USD 260,000 per year</option>
+                        <option value="270000">USD 270,000 per year</option>
+                        <option value="280000">USD 280,000 per year</option>
+                        <option value="290000">USD 290,000 per year</option>
+                        <option value="300000">USD 300,000 per year</option>
+                        <option value="310000">USD 310,000 per year</option>
+                        <option value="320000">USD 320,000 per year</option>
+                        <option value="330000">USD 330,000 per year</option>
+                        <option value="340000">USD 340,000 per year</option>
+                        <option value="350000">USD 350,000 per year</option>
+                        <option value="360000">USD 360,000 per year</option>
+                        <option value="370000">USD 370,000 per year</option>
+                        <option value="380000">USD 380,000 per year</option>
+                        <option value="390000">USD 390,000 per year</option>
+                        <option value="400000">USD 400,000 per year</option>
+                        <option value="410000">USD 410,000 per year</option>
+                        <option value="420000">USD 420,000 per year</option>
+                        <option value="430000">USD 430,000 per year</option>
+                        <option value="440000">USD 440,000 per year</option>
+                        <option value="450000">USD 450,000 per year</option>
+                        <option value="460000">USD 460,000 per year</option>
+                        <option value="470000">USD 470,000 per year</option>
+                        <option value="480000">USD 480,000 per year</option>
+                        <option value="490000">USD 490,000 per year</option>
+                        <option value="500000">USD 500,000 per year</option>
+                        <option value="510000">USD 510,000 per year</option>
+                        <option value="520000">USD 520,000 per year</option>
+                        <option value="530000">USD 530,000 per year</option>
+                        <option value="540000">USD 540,000 per year</option>
+                        <option value="550000">USD 550,000 per year</option>
+                        <option value="560000">USD 560,000 per year</option>
+                        <option value="570000">USD 570,000 per year</option>
+                        <option value="580000">USD 580,000 per year</option>
+                        <option value="590000">USD 590,000 per year</option>
+                        <option value="600000">USD 600,000 per year</option>
+                        <option value="610000">USD 610,000 per year</option>
+                        <option value="620000">USD 620,000 per year</option>
+                        <option value="630000">USD 630,000 per year</option>
+                        <option value="640000">USD 640,000 per year</option>
+                        <option value="650000">USD 650,000 per year</option>
+                        <option value="660000">USD 660,000 per year</option>
+                        <option value="670000">USD 670,000 per year</option>
+                        <option value="680000">USD 680,000 per year</option>
+                        <option value="690000">USD 690,000 per year</option>
+                        <option value="700000">USD 700,000 per year</option>
+                        <option value="710000">USD 710,000 per year</option>
+                        <option value="720000">USD 720,000 per year</option>
+                        <option value="730000">USD 730,000 per year</option>
+                        <option value="740000">USD 740,000 per year</option>
+                        <option value="750000">USD 750,000 per year</option>
+                    </select>
+                    <span class="salary-sep">—</span>
+                    <select class="max-salary">
+                        <option>Maximum per year</option>
+                        <option value="10000">USD 10,000 per year</option>
+                        <option value="20000">USD 20,000 per year</option>
+                        <option value="30000">USD 30,000 per year</option>
+                        <option value="40000">USD 40,000 per year</option>
+                        <option value="50000">USD 50,000 per year</option>
+                        <option value="60000">USD 60,000 per year</option>
+                        <option value="70000">USD 70,000 per year</option>
+                        <option value="80000">USD 80,000 per year</option>
+                        <option value="90000">USD 90,000 per year</option>
+                        <option value="100000">USD 100,000 per year</option>
+                        <option value="110000">USD 110,000 per year</option>
+                        <option value="120000">USD 120,000 per year</option>
+                        <option value="130000">USD 130,000 per year</option>
+                        <option value="140000">USD 140,000 per year</option>
+                        <option value="150000">USD 150,000 per year</option>
+                        <option value="160000">USD 160,000 per year</option>
+                        <option value="170000">USD 170,000 per year</option>
+                        <option value="180000">USD 180,000 per year</option>
+                        <option value="190000">USD 190,000 per year</option>
+                        <option value="200000">USD 200,000 per year</option>
+                        <option value="210000">USD 210,000 per year</option>
+                        <option value="220000">USD 220,000 per year</option>
+                        <option value="230000">USD 230,000 per year</option>
+                        <option value="240000">USD 240,000 per year</option>
+                        <option value="250000">USD 250,000 per year</option>
+                        <option value="260000">USD 260,000 per year</option>
+                        <option value="270000">USD 270,000 per year</option>
+                        <option value="280000">USD 280,000 per year</option>
+                        <option value="290000">USD 290,000 per year</option>
+                        <option value="300000">USD 300,000 per year</option>
+                        <option value="310000">USD 310,000 per year</option>
+                        <option value="320000">USD 320,000 per year</option>
+                        <option value="330000">USD 330,000 per year</option>
+                        <option value="340000">USD 340,000 per year</option>
+                        <option value="350000">USD 350,000 per year</option>
+                        <option value="360000">USD 360,000 per year</option>
+                        <option value="370000">USD 370,000 per year</option>
+                        <option value="380000">USD 380,000 per year</option>
+                        <option value="390000">USD 390,000 per year</option>
+                        <option value="400000">USD 400,000 per year</option>
+                        <option value="410000">USD 410,000 per year</option>
+                        <option value="420000">USD 420,000 per year</option>
+                        <option value="430000">USD 430,000 per year</option>
+                        <option value="440000">USD 440,000 per year</option>
+                        <option value="450000">USD 450,000 per year</option>
+                        <option value="460000">USD 460,000 per year</option>
+                        <option value="470000">USD 470,000 per year</option>
+                        <option value="480000">USD 480,000 per year</option>
+                        <option value="490000">USD 490,000 per year</option>
+                        <option value="500000">USD 500,000 per year</option>
+                        <option value="510000">USD 510,000 per year</option>
+                        <option value="520000">USD 520,000 per year</option>
+                        <option value="530000">USD 530,000 per year</option>
+                        <option value="540000">USD 540,000 per year</option>
+                        <option value="550000">USD 550,000 per year</option>
+                        <option value="560000">USD 560,000 per year</option>
+                        <option value="570000">USD 570,000 per year</option>
+                        <option value="580000">USD 580,000 per year</option>
+                        <option value="590000">USD 590,000 per year</option>
+                        <option value="600000">USD 600,000 per year</option>
+                        <option value="610000">USD 610,000 per year</option>
+                        <option value="620000">USD 620,000 per year</option>
+                        <option value="630000">USD 630,000 per year</option>
+                        <option value="640000">USD 640,000 per year</option>
+                        <option value="650000">USD 650,000 per year</option>
+                        <option value="660000">USD 660,000 per year</option>
+                        <option value="670000">USD 670,000 per year</option>
+                        <option value="680000">USD 680,000 per year</option>
+                        <option value="690000">USD 690,000 per year</option>
+                        <option value="700000">USD 700,000 per year</option>
+                        <option value="710000">USD 710,000 per year</option>
+                        <option value="720000">USD 720,000 per year</option>
+                        <option value="730000">USD 730,000 per year</option>
+                        <option value="740000">USD 740,000 per year</option>
+                        <option value="750000">USD 750,000 per year</option>
+                    </select>
+                    </div>
+                    <!-- //salary-row -->
+                    <span class="info">
+                        <strong class="highlight">It's illegal to not share salary range on job posts since 2021.</strong>
+                        Posts without salary will automatically show an estimate of salary based on similar jobs. Remote job postings are 
+                        <a href="#">legally required to show a salary compensation range</a> in 
+                        <a href="#">many U.S. states and countries</a>.
+                        Google does NOT index jobs without salary data. If it's a short-term gig, use the annual full-time equivalent. For example, if it's a 2-week project for $2,000, the annual equivalent would be $2,000 / 2 weeks * 52 weeks = $52,000. Please use USD equivalent. We don't have currency built-in yet and we'd like to use this salary data to show salary trends in remote work. 
+                        <a href="#">Remote OK is a supporter of #OpenSalaries</a>.
+                    </span>
+                </div>
+
+
+                <div class="benefits" id="benefits">
+                    <span class="head">Benefits 
+                        <span class="badge">NEW</span>
+                    </span>
+                    <div class="benefits-content">
+                        <div>💰 401(k)</div>
+                        <div>🌎 Distributed team</div>
+                        <div>⏰ Async</div>
+                        <div>🤓 Vision insurance</div>
+                        <div>🦷 Dental insurance</div>
+                        <div>🚑 Medical insurance</div>
+                        <div>🏖&nbsp; Unlimited vacation</div>
+                        <div>🏖&nbsp; Paid time off</div>
+                        <div>📆 4 day workweek</div>
+                        <div>💰 401k matching</div>
+                        <div>🏔&nbsp; Company retreats</div>
+                        <div>🏬 Coworking budget</div>
+                        <div>📚 Learning budget</div>
+                        <div>💪 Free gym membership</div>
+                        <div>🧘 Mental wellness budget</div>
+                        <div>🖥&nbsp; Home office budget</div>
+                        <div>🥧 Pay in crypto</div>
+                        <div>🥸 Pseudonymous</div>
+                        <div>💰 Profit sharing</div>
+                        <div>💰 Equity compensation</div>
+                        <div>⬜️ No whiteboard interview</div>
+                        <div>👀 No monitoring system</div>
+                        <div>🚫 No politics at work</div>
+                        <div>🎅 We hire old (and young)</div>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="head">How to apply?</span>
+
+                    <textarea name="description" class="description" aria-hidden="true" style="display: none;"></textarea>
+                    <div class="text text-input" aria-disabled="false">
+                        <div class="text-editor-container">
+                            <div class="text-editor-header">
+                                <div class="text-toolbar-overlord">
+                                    <div class="text-toolbar-primary">
+                                        <div class="text-toolbar-group" tabindex="-1">
+                                            <button type="button" title="Undo" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M9 10h6c2.21 0 4 1.79 4 4s-1.79 4-4 4h-3v2h3c3.31 0 6-2.69 6-6s-2.69-6-6-6H9V4L3 9l6 5z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+
+                                            <button type="button" title="Redo" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M9 20h3v-2H9c-2.21 0-4-1.79-4-4s1.79-4 4-4h6v4l6-5-6-5v4H9c-3.31 0-6 2.69-6 6s2.69 6 6 6"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+                                        </div>
+
+                                        <div class="text-toolbar-group" tabindex="-1">
+                                            <button type="button" title="Undo" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M13 4.5H7c-.83 0-1.5.67-1.5 1.5v12c0 .83.67 1.5 1.5 1.5h6.5c2.48 0 4.5-2.02 4.5-4.5 0-1.3-.56-2.46-1.44-3.28.58-.76.94-1.69.94-2.72 0-2.48-2.02-4.5-4.5-4.5m0 3c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5H8.5v-3zm.5 9h-5v-3h5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+
+                                            <button type="button" title="Redo" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M19 4H9v2h3.67L9.25 18H5v2h10v-2h-3.67l3.42-12H19z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+                                        </div>
+
+                                        <div class="text-toolbar-group" tabindex="-1">
+                                            <button type="button" title="bold" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M4 13h5v4h2V7H9v4H4V7H2v10h2zm18 2h-3V7h-1.41l-3.3 3.29 1.42 1.42 1.29-1.3V15h-3v2h8z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+
+                                            <button type="button" title="italic" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M4 13h5v4h2V7H9v4H4V7H2v10h2zm9-4h7v2h-5c-1.1 0-2 .9-2 2v2c0 1.1.9 2 2 2h7v-2h-7v-2h5c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2h-7z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+                                        </div>
+
+                                        <div class="text-toolbar-group" tabindex="-1">
+                                            <button type="button" title="heading1" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M8 11h13v2H8zm0-5h13v2H8zm0 10h13v2H8zM3 5.5h3v3H3zm0 5h3v3H3zm0 5h3v3H3z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+
+                                            <button type="button" title="heading2" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M3 16h2v.5H3v1h2v.5H3v1h3v-4H3zM4 6h1v3h1V5H4zm-1 5h2v.5H3V14h3v-1H4v-.5h2V10H3zm5 0h13v2H8zm0-5h13v2H8zm0 10h13v2H8z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+                                        </div>
+
+
+                                        <div class="text-toolbar-group" tabindex="-1">
+                                            <button type="button" title="increase-indent" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M11 15h10v2H11zm-8 4h18v2H3zm8-8h10v2H11zm0-4h10v2H11zM3 3h18v2H3zm0 9 6 4V8z"></path>
+                                                        </svg>
+                                                </span>
+                                            </button>
+
+                                            <button type="button" title="decrease-indent" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                                <span class="text-icon text-btn-icon-wrap">
+                                                    <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                        fill="currentColor" viewBox="0 0 24 24" >
+                                                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                        <path d="M11 15h10v2H11zm-8 4h18v2H3zm8-8h10v2H11zm0-4h10v2H11zM3 3h18v2H3zm0 5v8l6-4z"></path>
+                                                    </svg>
+                                                </span>
+                                            </button>
+                                        </div>
+
+                                        <button type="button" title="link" tabindex="-1" class="text-btn text-btn-disabled" aria-disabled="true">
+                                            <span class="text-icon text-btn-icon-wrap">
+                                                <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                                                    fill="currentColor" viewBox="0 0 24 24" >
+                                                    <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                                    <path d="M9.88 18.36a3 3 0 0 1-4.24 0 3 3 0 0 1 0-4.24l2.83-2.83-1.41-1.41-2.83 2.83a5.003 5.003 0 0 0 0 7.07c.98.97 2.25 1.46 3.54 1.46s2.56-.49 3.54-1.46l2.83-2.83-1.41-1.41-2.83 2.83Zm2.83-14.14L9.88 7.05l1.41 1.41 2.83-2.83a3 3 0 0 1 4.24 0 3 3 0 0 1 0 4.24l-2.83 2.83 1.41 1.41 2.83-2.83a5.003 5.003 0 0 0 0-7.07 5.003 5.003 0 0 0-7.07 0Z"></path><path d="m16.95 8.46-.71-.7-.7-.71-4.25 4.24-4.24 4.25.71.7.7.71 4.25-4.24z"></path>
+                                                </svg>
+                                            </span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div><br>
+                        <span class="head">Apply URL*</span>
+                        <input type="text" name="apply-url" class="input-url" placeholder="https://" value>
+                        <span class="info">
+                            Apply URLs with a form an applicant can fill out generally receive a lot more applicants than having people apply by email (below). A good platform to have applicants apply on is 
+                            <a href="#">Lever</a> (not affiliated).
+                        </span>
+                    </div>
+                    <span class="or">or</span>
+                    <div class="apply-email">
+                        <span class="head">Apply email address*</span>
+                        <input type="text" name="apply-email" class="input-email readonly disabled" placeholder="Apply email address">
+                        <span class="info">
+                            This email is public (!), the [ Apply ] button links to it if you do not specify an Apply URL above. We recommend using an Apply URL, instead of an Apply Email Address, because you might get a lot of spam/automated applicants by email.
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <!-- //Job Details -->
+
+
+            <!-- Company -->
+            <div class="main-group group-company">
+                <div class="group-heading"> Company </div>
+                <div>
+                    <span class="head">Company Twitter</span>
+                    <input type="text" name="company-twitter" class="input-company-twitter" placeholder="username" value>
+                    <span class="info">
+                        Twitter username without @. Not required, but used to tag your company when we tweet out your job post.
+                    </span>
+                </div>
+
+                <div>
+                    <span class="head">Company email* (stays private, for invoice + edit link)</span>
+                    <input type="text" name="company-email" class="input-company-email" value>
+                    <span class="info">
+					    Make sure this email is accessible by you! We use this to send the invoice and edit link. We can not and do not manually resend it! If you use your company domain (same as company name), we will show a [ Verified ] tag on your job post.
+                    </span>
+                </div>
+
+                <div>
+                    <span class="head">Invoice email (stays private)</span>
+                    <input type="text" name="invoice-email" class="input-invoice-email" value>
+                    <span class="info">
+                        We send a copy of the invoice and edit link to here too. You can write your finance department or accountant expenses email here so they get a copy of the invoice for your bookkeeping.
+                    </span>
+                </div>
+
+                <div>   
+                    <span class="head">Invoice address*</span>
+                    <textarea name="company-address" class="textarea-company-address" placeholder="e.g. your company's full name and full invoice address, including building, street, city and country; also things like your VAT number, this is shown on the invoice."></textarea>
+                    <span class="info">
+                        Specify your company address here and we'll put it on your invoice for your bookkeeping. Be sure to [ Save changes ] in bottom right after editing your invoice address. Then it'll be instantly updated on the invoice.
+                    </span>
+                </div>
+
+                <div>
+                    <span class="head">Invoice notes / PO number</span>
+                    <input type="text" class="input-invoice-notes" placeholder="e.g. PO number 1234" value>
+                    <span class="info">
+                        Not required. Add notes here that you'd like to see on the invoice/receipt such as a Purchase Order number or any other internal notes you need for reference. You can add or edit this later.
+                    </span>
+                </div>
+
+                <div>
+                    <span class="head">Pay later</span>
+                    <p class="pay-later">
+                        <input type="checkbox" name="input-pay-later" class="input-show">
+                        <span> I'd like to pay later </span>
+                    </p>
+                    <span class="info">
+                        Need to get approval for this payment? Or send the invoice to your finance department first? No problem, we'll save your job post and send you (and your finance department below) a payment link. Once it's paid we immediately publish it!
+                    </span>
+                </div>
+            </div>
+            <!-- //Company -->
+
+
+            <!-- Feedback About Remote OK -->
+            <div class="main-group group-feedback">
+                <div class="group-heading"> Feedback about Remote OK </div>
+                <span class="head">Feedback box</span>
+                <textarea class="textarea-feedback-box"></textarea>
+                <span class="info">
+				    This isn't part of the job post. If you have any feature requests or general feedback about posting a job Remote OK, leave it here. Please be radically honest, I'm always improving the site and act on your feedback fast. It's most important that you're happy with the site and I want you to keep coming back to post here! This feedback box gets sent straight to my phone wherever I am. -Pieter Levels, Solofounder of Remote OK
+			    </span><br><br>
+            </div>
+            <!-- Feedback About Remote OK -->
+
+
+            <!-- Preview -->
+            <div class="main-group group-preview">
+                <div class="group-heading"> Preview </div>
+                <p class="top-text">
+                    <strong>Here's a preview of how your job post will look like</strong><br>
+                    Don't worry if it's not perfect the first time: your job is fully editable for free after posting it!
+                </p>
+
+                <div class="tab-wrapper">
+                    <div class="watermark"> PREVIEW </div>
+                    <div class="preview" id="board">
+                        <div class="header-row">
+                            <div class="brand">
+                                <div class="logo"><img src="../images/logo-square.webp" alt=""></div>
+                                <div class="meta">Company<br><span>Position</span><br><div class="pill">🌎 Worldwide</div></div>
+                            </div>
+                            <div class="btn-ghost">Apply</div>
+                        </div>
+
+                        <div class="main-body">
+                            <h1>Company is hiring a</h1>
+                            <h2 class="job-title">Remote Position</h2>
+                            <p>The description of the job position will appear here. Write this in the "Job Description" box above.</p>
+                        </div>
+
+                        <div class="apply-card">
+                            <span>How do you apply?</span>
+                            <p>Here the instructions go on how to apply for this job. Write them in the "How to Apply?" box.</p>
+                            <div class="btn-outline">Apply for this job</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- //Preview -->
+
+
+            <!-- Partner -->
+            <div class="main-group group-partners">
+                <div class="group-heading">From our partners (opens in new window)</div>
+                <div class="promo-banner">
+                    <div class="promo-left">
+                        <div class="promo-icon">
+                            <div class="feather-shape"><img src="../images/safety-wing.png" alt=""></div>
+                        </div>
+                        <div class="promo-text">
+                            <div class="promo-title">The first health insurance for remote startups</div>
+                            <div class="promo-subtitle">A fully equipped health insurance that works for all your global</div>
+                        </div>
+                    </div>
+                    <div class="promo-btn">Sign up</div>
+                </div>
+            </div>
+            <!-- //Partner -->
+        </div>
+        <!-- //Left-Box -->
+
+        <!-- Right-Box -->
+        <div class="right">
+            <p class="tag-line">
+                Remote OK is
+                <a href="#">
+                    <strong>the most popular remote jobs board in the world</strong>
+                </a>
+                trusted by millions of remote workers and leading remote companies like
+            </p>
+
+            <!-- Partners-Logo -->
+            <div class="partners-logo">
+                <span>
+                    <img src="../images/aws.png" alt="aws">
+                </span>
+                <span>
+                    <img src="../images/espn.svg" alt="espn">
+                </span>
+                <span>
+                    <img src="../images/ibm.webp" alt="ibm">
+                </span>
+                <span>
+                    <img src="../images/microsoft.webp" alt="microsoft">
+                </span>
+                <span>
+                    <img src="../images/scale-ai.webp" alt="scale-ai">
+                </span>
+                <span>
+                    <img src="../images/ycombinator.png" alt="ycombinator">
+                </span>
+                <span>
+                    <img src="../images/github.png" alt="github">
+                </span>
+                <span>
+                    <img src="../images/posthog.png" alt="posthog">
+                </span>
+                <span>
+                    <img src="../images/mozilla.png" alt="mozilla">
+                </span>
+                <span>
+                    <img src="../images/stripe.png" alt="stripe">
+                </span>
+                <span>
+                    <img src="../images/cloudflare.webp" alt="cloudflare">
+                </span>
+                <span>
+                    <img src="../images/shopify.png" alt="shopify">
+                </span>
+                <span>
+                    <img src="../images/godaddy.webp" alt="godaddy">
+                </span>
+                <span>
+                    <img src="../images/easyjet.webp" alt="easyjet">
+                </span>
+                <span>
+                    <img src="../images/indeed.webp" alt="indeed">
+                </span><br><br>
+                <span style="font-weight: 800; text-transform: uppercase; font-size: 12px; cursor: pointer; opacity: 0.5;">Show more</span><br><br>
+            </div> 
+            <!-- //Partners-Logo -->
+            
+
+            <!-- Validations -->
+            <p class="p-8">
+                Starting from
+                <span class="icons">💳  
+                    <span>$299</span>  
+                </span>
+                <span>for 30 days</span>
+            </p>
+
+            <p class="p-8" title="Reach 2,700,000+ remote workers over 30 days">
+                Reach 
+                <span class="icons">🚀 2,700,000+</span> remote workers/mo
+            </p>
+
+            <p class="p-2">
+                Distributed on the 
+                <span class="icons"><img src="../images/google_icon1.png" alt="">
+                    Google for Jobs
+                </span>
+                <span>recruitment network</span>
+            </p>
+
+            <p class="p-3">
+                Rated
+                <span class="stars">
+                    <span class="color-stars">
+                        <img src="../images/emoji-star.webp" alt="star">
+                        <img src="../images/emoji-star.webp" alt="star">
+                        <img src="../images/emoji-star.webp" alt="star">
+                        <img src="../images/emoji-star.webp" alt="star">
+                        <img src="../images/emoji-star.webp" alt="star">
+                    </span>
+                </span>
+                <span>Customer rating
+                    <strong>9.0</strong> | 
+                    <strong>60,259</strong> reviews
+                </span>
+            </p>
+
+            <p class="p-8">
+                Emailed to
+                <span class="icons">
+                    <img src="../images/mail.gif" alt="mail" title="It's 1995 and welcome to my Geocities homepage, my hobbies are puzzles and maybe you can be the final piece">
+                    2,311,274
+                </span>
+                <span>remote job seekers</span>
+            </p>
+
+            <p class="p-8">
+                Crossposted to
+                <span class="icons">✨ 240 job boards</span>
+                that currently use 
+                <a href="#">our API</a>
+            </p>
+
+            <p class="p-8">
+                Guaranteed
+                <span class="icons">🎡 200+ [Apply] clicks</span>
+                or we auto bump it for free 
+            </p>
+
+            <p class="p-9">
+                Pay with
+                <br>
+                <img src="../images/payment-methods.webp" alt="payment">
+                <br>
+                🔐 Secure payment with Stripe
+            </p>
+            <!-- //Validations -->
+
+
+            <!-- People Introducing -->
+            <div class="split"></div>
+            <div class="img-part">
+                <img src="../images/testimonial-edwin-stripe-3.jpeg" alt="image-logo">
+            </div>
+            <p class="text-part">
+                "<span class="highlight1">The response has been amazing! A lotttt of applicants.</span> Thank you, and everything Remote OK did, to help with this!" <br><br>
+                — 
+                <a href="#"><strong>Edwin</strong></a>
+                , DevRel at 
+                <strong><a href="#">OpenAI</a></strong>
+            </p>
+
+            <div class="split"></div>
+            <div class="img-part">
+                <img src="../images/testimonial-sara-komoot-2.jpg" alt="img-logo">
+                <img src="../images/green-image.webp" alt="img-icon" style="object-fit: cover; position: absolute; border-radius: 100%; width: 50px; height: 50px; top: 0; right:0; border: 2px solid #fbfbfb;">
+            </div>
+            <p class="text-part">
+                "Remote OK has been  
+                <span class="highlight1">an essential platform</span> 
+                for attracting great talent to our remote-first company" <br><br>
+                — 
+                <strong><a href="#">Sara</a></strong>, Recruitment at 
+                <strong><a href="#">Komoot</a></strong>
+            </p>
+
+            <div class="split"></div>
+            <div class="img-part">
+                <img src="../images/testimonial-andy-tettra.webp" alt="img-logo">
+                <img src="../images/shark-tail.webp" alt="img-icon" style="object-fit: cover; position: absolute; border-radius: 100%; width: 50px; height: 50px; top: 0; right:0; border: 2px solid #fbfbfb;">
+            </div>
+            <p class="text-part"> 
+                "I want to say that 
+                <span class="highlight1">having 1,500 applicants to sort through</span>
+                is a good problem to have and thanks to y'all for making that happen" <br><br>
+                — 
+                <strong><a href="#">Andy</a></strong>, CEO at 
+                <strong><a href="#">Tettra</a></strong>
+            </p>
+
+            <div class="split"></div>
+            <div class="img-part">
+                <img src="../images/testimonial-tris-aula.jpg" alt="img-logo">
+            </div>
+            <p class="text-part"> 
+                "FYI -  
+                <span class="highlight1">We are loving the performance of the job ads</span>,
+                we have had so many great applicants. Thank you for your great work on building this job board :)" <br><br>
+                — 
+                <strong><a href="#">Tris</a></strong>, Global Sourcing Lead at   
+                <strong><a href="#">Aula Education</a></strong>
+            </p>
+
+            <div class="split"></div>
+            <div class="img-part">
+                <img src="../images/testimonial-zsolt.webp" alt="img-logo">
+                <img src="../images/testimonial-zsolt.webp" alt="img-icon" style="object-fit: cover; position: absolute; border-radius: 100%; width: 50px; height: 50px; top: 0; right:0; border: 2px solid #fbfbfb;">
+            </div>
+            <p class="text-part"> 
+                "I love the site, I tried so many different job sites and 
+                <span class="highlight1">Remote OK is by far the best to deliver</span>."<br><br>
+                — 
+                <strong><a href="#">Zsolt</a></strong>, Founder & CEO at 
+                <strong><a href="#">PingPong</a></strong>
+            </p>
+
+            <div class="split"></div>
+            <div class="img-part">
+                <img src="../images/testimonial-baptiste-crisp.jpg" alt="img-logo">
+            </div>
+            <p class="text-part"> 
+                "We super like Remote OK. 
+                <span class="highlight1">We had around 100 applicants</span>
+                for our previous job post, so we are doing a new one :)" <br><br>
+                — 
+                <strong><a href="#">Baptiste</a></strong>, Founder & CEO at  
+                <strong><a href="#">Crisp Chat</a></strong>
+            </p>
+
+            <div class="split"></div>
+            <div class="img-part">
+                <img src="../images/testimonial-ken-savvy.jpg" alt="img-logo">
+            </div>
+            <p class="text-part"> 
+                "Awesome, you rock! 
+                <span class="highlight1">Your customer support is a perfect example of why I stick with your site</span>
+                as our "go-to" job board..." <br><br>
+                — 
+                <strong><a href="#">Baptiste</a></strong>, Founder & CEO at  
+                <strong><a href="#">Crisp Chat</a></strong>
+            </p>
+
+            <div class="split"></div>
+            <div class="img-part">
+                <img src="../images/testimonial-peter-benei.png" alt="img-logo">
+            </div>
+            <p class="text-part"> 
+                Hey Pieter, just a quick shout out to your amazing stuff at Remote OK - we posted 2 jobs in the recent month now, and a quick feedback on the applicants: we not just getting a ton of them, but 
+                <span class="highlight1">people coming from Remote OK are much much much more valid and higher quality</span>
+                compared to people coming from LinkedIn, Angel, VirtualVocations, Remotive, or Indeed, as we posted our jobs there too. So big fan of Remote OK, the last job was only posted there. Thanks for the good stuff! <br><br>
+                — 
+                <strong><a href="#">Peter</a></strong>, COO at  
+                <strong><a href="#">KISSPatent</a></strong>
+            </p>
+
+            <div class="split"></div>
+            <div class="img-part">
+                <img src="../images/testimonial-crossover.jpg" alt="img-logo">
+            </div>
+            <p class="text-part"> 
+                "Thank you for the collaboration, it was a pleasure working with you and with Remote OK. It was 
+                <span class="highlight1">the best job board targeted at remote professionals in terms of results.</span>"<br><br>
+                — 
+                <strong>Alex</strong>, Global Sourcing Strategist at 
+                <strong><a href="#">Crossover</a></strong>
+            </p>
+
+            <div class="split"></div>
+            <div class="img-part">
+                <img src="../images/cat-man.webp" alt="img-logo">
+            </div>
+            <p class="text-part">
+                👋 Hi! I'm the maker of Remote OK and other sites related to remote work such as
+                <a href="#">Nomads.com</a>.
+                Remote OK isn't a big team, it's actually just a one-man operation which is me on a laptop somewhere in the world. I built Remote OK to help 🚀 accelerate the revolution that is remote work (and pay my rent and coffee). My site has now become the
+                <a href="#">#1 remote job platform</a>
+                in the world! <br><br>
+                Remote work gives people more flexibility in their daily lives, and lets employers hire the 🏆 best talent regardless of where they are located in the 🌍 world. That's the most significant change to work since the industrial revolution, and that's why I make this site. <br><br>
+                Need help posting your job? Here's
+                <a href="#">my 𝕏</a>.
+                Tweet to me and I'll help you personally and can also help you if you'd like to buy multiple 
+                <a href="#">job posts packages</a>
+                or
+                <a href="#">get a discount</a>. <br><br>
+                Go remote!
+                <br>
+                <br>
+                <strong>
+                —
+                <a href="#">Pieter Levels</a>,
+                </strong>
+                Solofounder of 
+                <strong>Remote OK</strong>
+            </p>
+            <!-- //People Introducing -->
+        </div>
+        <!-- //Right-Box -->
+    </div>
+    <!-- //Whole-Box -->
+
+
+    <!-- Footer-Right -->
+    <div class="footer-right-button">
+        <div class="footer-post">
+            Post a job — 
+            <span class="price">
+                $<s>545</s> $491
+            </span>
+        </div>
+    </div>
+    <!-- //Footer-Right -->
+
+
+    <!-- Footer-Left -->
+    <div class="footer-left-button">
+        <div class="header-row">
+            <div class="brand">
+                <div class="logo"><img src="../images/logo-square.webp" alt=""></div>
+                <div class="meta">Company<br><span>Position</span><br><div class="pill">🌎 Worldwide</div></div>
+            </div>
+            <div class="btn-ghost">Apply</div>
+        </div>
+    </div>
+    <!-- //Footer-Left -->
+</body>
+</html>

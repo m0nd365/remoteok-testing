@@ -1,0 +1,8 @@
+{
+  "label": "Minimum",
+  "value": 10,
+  "unit": "k/year",
+  "min": 0,
+  "max": 250,
+  "step": 10
+}

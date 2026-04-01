@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Health insurance",
+    "class": "btn btn-health",
+    "link": "#"
+  },
+  {
+    "name": "Post a job →",
+    "class": "btn btn-post-a-job",
+    "link": "pages/post-jobs.html"
+  },
+  {
+    "name": "Log in",
+    "class": "btn btn-login",
+    "link": "pages/login.html"
+  }
+]

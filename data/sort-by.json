@@ -1,0 +1,9 @@
+[
+  { "name": "Sort by", "emoji": "🦴" },
+  { "name": "Latest jobs", "emoji": "🆕" },
+  { "name": "Highest paid", "emoji": "💵" },
+  { "name": "Most viewed", "emoji": "👀" },
+  { "name": "Most applied", "emoji": "✅" },
+  { "name": "Hottest", "emoji": "🔥" },
+  { "name": "Most benefits", "emoji": "🎪" }
+]

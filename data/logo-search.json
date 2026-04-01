@@ -1,0 +1,83 @@
+[
+    {
+        "sectionTitle": "GENERAL",
+        "linksLeft": [
+            { "text": "Frontpage", "icon": "images/logo-square.webp" },
+            { "text": "Dark mode", "emoji": "🌗" },
+            { "text": "Post a job", "emoji": "🚨" }
+        ],
+        "linksRight": [
+            { "text": "Remote jobs", "emoji": "🏝" },
+            { "text": "Hire remote workers", "emoji": "👩‍💻" },
+            { "text": "Go premium", "emoji": "⭐️" }
+        ]
+    },
+    {
+        "sectionTitle": "TOP JOBS",
+        "linksLeft": [
+            { "text": "AI Jobs", "emoji": "🦾" },
+            { "text": "Distributed team", "emoji": "🌎" },
+            { "text": "Engineer jobs", "emoji": "🤓" },
+            { "text": "Senior jobs", "emoji": "👵" },
+            { "text": "Management jobs", "emoji": "💼" },
+            { "text": "Lead jobs", "emoji": "👩‍✈️" }
+        ],
+        "linksRight": [
+            { "text": "Async jobs", "emoji": "⏰" },
+            { "text": "Support jobs", "emoji": "🎧" },
+            { "text": "Software jobs", "emoji": "🤓" },
+            { "text": "Technical jobs", "emoji": "🛠️" },
+            { "text": "Growth jobs", "emoji": "🚀" }
+        ]
+    },
+    {
+        "sectionTitle": "COMPANIES",
+        "linksLeft": [
+            { "text": "Post a remote job", "emoji": "🚨" },
+            { "text": "Ask for a discount", "emoji": "🏷️" },
+            { "text": "Health insurance for nomads", "icon": "images/safety-wing.png" }
+        ],
+        "linksRight": [
+            { "text": "Buy a job bundle", "emoji": "📦" },
+            { "text": "Health insurance for teams", "icon": "images/safety-wing.png" }
+        ]
+    },
+    {
+        "sectionTitle": "FEEDS",
+        "linksLeft": [
+            { "text": "Remote Jobs API", "emoji": "🛠️" },
+            { "text": "JSON feed", "emoji": "🪓" },
+            { "text": "Engineer jobs", "emoji": "🤓" }
+        ],
+        "linksRight": [
+            { "text": "RSS feed", "emoji": "🪚" },
+            { "text": "Hacker News mode", "icon": "images/y18.svg" }
+        ]
+    },
+    {
+        "sectionTitle": "HELP",
+        "linksLeft": [
+            { "text": "Ideas + bugs", "emoji": "💡" },
+            { "text": "Merch", "emoji": "🛍️" }
+        ],
+        "linksRight": [
+            { "text": "Changelog", "emoji": "🚀" },
+            { "text": "FAQ & Help", "emoji": "🛟" }
+        ]
+    },
+    {
+        "sectionTitle": "OTHER PROJECTS",
+        "linksLeft": [
+            { "text": "Remote work stats", "emoji": "📊", "badge": "new" },
+            { "text": "Highest paying remote jobs", "emoji": "💰" },
+            { "text": "Become a digital nomad", "emoji": "🌍" },
+            { "text": "Photo AI", "emoji": "📸" }
+        ],
+        "linksRight": [
+            { "text": "Top remote companies", "emoji": "👷" },
+            { "text": "State of remote work", "emoji": "🧪" },
+            { "text": "Web3 Jobs", "emoji": "🔮" },
+            { "text": "Interior AI", "emoji": "🏡" }
+        ]
+    }
+]
